@@ -2,6 +2,7 @@
   "appConfig": {
     "appName": "شاشة بلاي",
     "logoUrl": "",
+    "tmdbApiKey": "",
     "maintenanceMode": false,
     "maintenanceMessage": "التطبيق تحت الصيانة حالياً لتحسين الجودة، نعود قريباً.",
     "update": {
@@ -27,7 +28,8 @@
       "showSlider": true,
       "showMatches": true,
       "showSeries": true,
-      "showMovies": true
+      "showMovies": true,
+      "showChannels": true
     },
     "ads": {
       "globalEnabled": true,
@@ -132,7 +134,10 @@
       "id": "mov_1",
       "title": "طريق النهاية",
       "category": "arabic",
-      "genres": ["أكشن", "إثارة"],
+      "genres": [
+        "أكشن",
+        "إثارة"
+      ],
       "year": 2026,
       "rating": 8.7,
       "poster": "https://picsum.photos/seed/shasha-movie-1/600/900",
@@ -141,15 +146,30 @@
       "featured": true,
       "addedAt": "2026-12-20",
       "servers": [
-        { "name": "سيرفر ١ (جودة عالية)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" },
-        { "name": "سيرفر ٢ (نسخة احتياطية)", "type": "mp4", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر ١ (جودة عالية)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر ٢ (نسخة احتياطية)",
+          "type": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     },
     {
       "id": "mov_2",
       "title": "الحارس الأخير",
       "category": "global",
-      "genres": ["أكشن", "مغامرة"],
+      "genres": [
+        "أكشن",
+        "مغامرة"
+      ],
       "year": 2025,
       "rating": 8.1,
       "poster": "https://picsum.photos/seed/shasha-movie-2/600/900",
@@ -158,14 +178,23 @@
       "featured": true,
       "addedAt": "2026-12-18",
       "servers": [
-        { "name": "سيرفر ١ (بث مباشر)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر ١ (بث مباشر)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     },
     {
       "id": "mov_3",
       "title": "حكاية إسطنبول",
       "category": "turkish",
-      "genres": ["دراما", "رومانسي"],
+      "genres": [
+        "دراما",
+        "رومانسي"
+      ],
       "year": 2025,
       "rating": 7.8,
       "poster": "https://picsum.photos/seed/shasha-movie-3/600/900",
@@ -174,14 +203,23 @@
       "featured": false,
       "addedAt": "2026-12-15",
       "servers": [
-        { "name": "سيرفر ١ (جودة عالية)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر ١ (جودة عالية)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     },
     {
       "id": "mov_4",
       "title": "ليل القاهرة",
       "category": "arabic",
-      "genres": ["كوميديا", "دراما"],
+      "genres": [
+        "كوميديا",
+        "دراما"
+      ],
       "year": 2024,
       "rating": 7.5,
       "poster": "https://picsum.photos/seed/shasha-movie-4/600/900",
@@ -190,7 +228,13 @@
       "featured": false,
       "addedAt": "2026-12-10",
       "servers": [
-        { "name": "سيرفر ١ (ملف مباشر)", "type": "mp4", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر ١ (ملف مباشر)",
+          "type": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     }
   ],
@@ -199,9 +243,13 @@
       "id": "ser_1",
       "title": "ظل المدينة",
       "category": "arabic",
-      "genres": ["دراما", "غموض", "جريمة"],
+      "genres": [
+        "دراما",
+        "غموض",
+        "جريمة"
+      ],
       "year": 2026,
-      "rating": 9.0,
+      "rating": 9,
       "poster": "https://picsum.photos/seed/shasha-series-1/600/900",
       "backdrop": "https://picsum.photos/seed/shasha-series-1-bg/1600/900",
       "description": "محقق شاب يلاحق سلسلة اختفاءات غامضة في مدينة لا تنام، ليكتشف أن لكل ضحية صلة سرية بالماضي.",
@@ -216,21 +264,39 @@
               "episodeNumber": 1,
               "title": "الحلقة ١: البداية",
               "servers": [
-                { "name": "سيرفر ١", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "hls",
+                  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             },
             {
               "episodeNumber": 2,
               "title": "الحلقة ٢: الخيط الأول",
               "servers": [
-                { "name": "سيرفر ١", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "hls",
+                  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             },
             {
               "episodeNumber": 3,
               "title": "الحلقة ٣: وجوه مألوفة",
               "servers": [
-                { "name": "سيرفر ١", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "hls",
+                  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             }
           ]
@@ -243,7 +309,13 @@
               "episodeNumber": 1,
               "title": "الحلقة ١: عودة الظل",
               "servers": [
-                { "name": "سيرفر ١", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "hls",
+                  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             }
           ]
@@ -254,7 +326,10 @@
       "id": "ser_2",
       "title": "وريث العرش",
       "category": "turkish",
-      "genres": ["دراما", "تاريخي"],
+      "genres": [
+        "دراما",
+        "تاريخي"
+      ],
       "year": 2025,
       "rating": 8.6,
       "poster": "https://picsum.photos/seed/shasha-series-2/600/900",
@@ -271,14 +346,26 @@
               "episodeNumber": 1,
               "title": "الحلقة ١: الوصية",
               "servers": [
-                { "name": "سيرفر ١", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "hls",
+                  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             },
             {
               "episodeNumber": 2,
               "title": "الحلقة ٢: التحالف",
               "servers": [
-                { "name": "سيرفر ١", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "hls",
+                  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             }
           ]
@@ -289,7 +376,10 @@
       "id": "ser_3",
       "title": "المحقق الغامض",
       "category": "global",
-      "genres": ["جريمة", "غموض"],
+      "genres": [
+        "جريمة",
+        "غموض"
+      ],
       "year": 2025,
       "rating": 8.3,
       "poster": "https://picsum.photos/seed/shasha-series-3/600/900",
@@ -306,7 +396,13 @@
               "episodeNumber": 1,
               "title": "الحلقة ١: لغز الغرفة المغلقة",
               "servers": [
-                { "name": "سيرفر ١", "type": "mp4", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "userAgent": "", "referer": "" }
+                {
+                  "name": "سيرفر ١",
+                  "type": "mp4",
+                  "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                  "userAgent": "",
+                  "referer": ""
+                }
               ]
             }
           ]
@@ -328,7 +424,13 @@
       "score": "0 - 0",
       "featured": true,
       "servers": [
-        { "name": "سيرفر بث ١ (جودة عالية)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر بث ١ (جودة عالية)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     },
     {
@@ -344,7 +446,13 @@
       "score": "1 - 1",
       "featured": true,
       "servers": [
-        { "name": "سيرفر بث ١ (مباشر)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر بث ١ (مباشر)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     },
     {
@@ -360,7 +468,13 @@
       "score": "0 - 0",
       "featured": true,
       "servers": [
-        { "name": "سيرفر بث ١ (جودة عالية)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر بث ١ (جودة عالية)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
     },
     {
@@ -376,8 +490,76 @@
       "score": "2 - 1",
       "featured": false,
       "servers": [
-        { "name": "سيرفر بث ١ (إعادة)", "type": "hls", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "userAgent": "", "referer": "" }
+        {
+          "name": "سيرفر بث ١ (إعادة)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
       ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch_1",
+      "name": "شاشة الرياضية",
+      "category": "sports",
+      "logo": "",
+      "featured": true,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_2",
+      "name": "شاشة نيوز",
+      "category": "news",
+      "logo": "",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "hls",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_3",
+      "name": "شاشة دراما",
+      "category": "drama",
+      "logo": "",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (نسخة احتياطية)",
+          "type": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_4",
+      "name": "شاشة أطفال",
+      "category": "kids",
+      "logo": "",
+      "featured": false,
+      "status": "offline",
+      "servers": []
     }
   ]
 }
