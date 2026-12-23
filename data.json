@@ -560,6 +560,6806 @@
       "featured": false,
       "status": "offline",
       "servers": []
+    },
+    {
+      "id": "ch_5",
+      "name": "2M (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/PJYTfHi.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_218/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_6",
+      "name": "2M MENA (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/PJYTfHi.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_7",
+      "name": "2M Monde (360p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/MvpntzA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_8",
+      "name": "2M Monde +1 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/MvpntzA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_9",
+      "name": "2M Monde HD",
+      "category": "general",
+      "logo": "https://i.imgur.com/MvpntzA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_10",
+      "name": "3.16 Channel (1080p)",
+      "category": "general",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://316hls.wns.live/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_11",
+      "name": "4Kids TV (1080p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/507piHp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_12",
+      "name": "Abdulmajeed Abdullah (1080p)",
+      "category": "general",
+      "logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_13",
+      "name": "ABNsat (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/WhPlJzh.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_14",
+      "name": "Aden TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/ut3fI8D.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_15",
+      "name": "Afaq TV",
+      "category": "general",
+      "logo": "https://i.imgur.com/t7CaTu3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_16",
+      "name": "Afghanistan International (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/r8MmFRX.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hls.afintl.com/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_17",
+      "name": "Aflam (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/cTLj7Yt.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_18",
+      "name": "Aflam TV (720p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/XqQxO9J.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_19",
+      "name": "Aghani Aghani TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/o6HSfNg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.streamlane.tv/hls/aghanitv/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_20",
+      "name": "Aghapy TV (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_21",
+      "name": "AIC TV (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/klCgyAL.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_22",
+      "name": "Ajman TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/hVNIwgE.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_23",
+      "name": "Ajyal TV (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/i6Y7beR.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_24",
+      "name": "AL24 News",
+      "category": "news",
+      "logo": "https://i.imgur.com/vyVEXYL.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_25",
+      "name": "Al Alam Al Yawm",
+      "category": "news",
+      "logo": "https://i.imgur.com/aAGjAoW.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_26",
+      "name": "Al Alamiya 2",
+      "category": "general",
+      "logo": "https://i.imgur.com/5FrE3Nv.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://82.212.74.98:8000/live/7815.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_27",
+      "name": "Al Arabiya Business (1080p)",
+      "category": "general",
+      "logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_28",
+      "name": "Al Arabiya Programs (1280p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/Hoc3cfO.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_29",
+      "name": "Al Araby TV 2 (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/Gp5mNea.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_30",
+      "name": "Al Araby TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/YMqWEe4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_31",
+      "name": "Al Ekhbariya (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/WcRlHQm.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_32",
+      "name": "Al Ghad TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/ga6NXb9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_33",
+      "name": "Al Hadath (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/De4SEWE.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_34",
+      "name": "Al Hayat TV (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/M8ZuzeB.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_35",
+      "name": "Al Hiwar TV (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/UjOxwdd.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_36",
+      "name": "Al Horreya TV (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/EK75DMJ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_37",
+      "name": "Al Iraqia (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/8qQouTW.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_38",
+      "name": "Al Iraqia News (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/feQTXeZ.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_39",
+      "name": "Al Iraqia Sport (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/DrrlxTO.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_40",
+      "name": "Al Ittihad TV (552p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/QMUjPXx.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_41",
+      "name": "Al Jadeed (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/CfxR8o3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_391/mono.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_42",
+      "name": "Al Janoub TV",
+      "category": "news",
+      "logo": "https://i.imgur.com/rxDh6W1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.alissahost.net/hls/test.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_43",
+      "name": "Al Jazeera 2 (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/miq8O1Q.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_44",
+      "name": "Al Jazeera (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/7bRVpnu.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_45",
+      "name": "Al Jazeera Documentary (1080p) [Geo-blocked]",
+      "category": "documentary",
+      "logo": "https://i.imgur.com/5dNJlLo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_46",
+      "name": "Al Jazeera Mubasher 24 (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/LMCcIZ2.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_47",
+      "name": "Al Jazeera Mubasher (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/X80DQvF.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_48",
+      "name": "Al Jazeera Mubasher Broadcast 2 (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/nJmi6G6.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_49",
+      "name": "Al Maaref TV (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/QFnztgo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_50",
+      "name": "Al Madina (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/NVOeM3P.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_51",
+      "name": "Al Maghribia (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/7GaahYh.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_205/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_52",
+      "name": "Al Mamlaka TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/UeTseMV.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_53",
+      "name": "Al Masar TV (576p)",
+      "category": "news",
+      "logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://starmenajo.com/hls/almasar/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_54",
+      "name": "Al Mashhad (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/6G6fxs5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_55",
+      "name": "Al Masirah (720p) [Not 24/7]",
+      "category": "news",
+      "logo": "https://i.imgur.com/V055t5e.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_56",
+      "name": "Al Masirah Mubacher (642p) [Not 24/7]",
+      "category": "news",
+      "logo": "https://i.imgur.com/0xHb3XM.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_57",
+      "name": "Al Masriyah (1080p)",
+      "category": "general",
+      "logo": "https://i.ibb.co/Kx7wmXCQ/almasriya.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_247/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_58",
+      "name": "Al Mayadeen TV (576p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/GtQOKeW.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_59",
+      "name": "Al Najah News (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/c2bwn4G.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_60",
+      "name": "Al Qahera News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/37t7yfO.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_61",
+      "name": "Al Qamar TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/zkBT0C8.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_62",
+      "name": "Al Quran Al Kareem TV (1080p)",
+      "category": "religious",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_63",
+      "name": "Al Rasheed TV (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/ltyRjPK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_64",
+      "name": "Al Rayyan Old TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/4qB5iN0.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_65",
+      "name": "Al Rayyan TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/Ts3RjTV.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_66",
+      "name": "Al Resalah (1080p) [Geo-blocked]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/7o4HgrP.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_67",
+      "name": "Al Riyadh Radio (1080p)",
+      "category": "general",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_68",
+      "name": "Al Safwa (540p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/bMk4O5E.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_69",
+      "name": "Al Saudiya (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/GRQTndk.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_70",
+      "name": "Al Saudiya Alaan (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/sEOjApe.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_71",
+      "name": "Al Shallal TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/otAHLRo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_72",
+      "name": "Al Sharqiya (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/mJIG5IV.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_144/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_73",
+      "name": "Al Sharqiya Min Kabla (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/m4qheI4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_74",
+      "name": "Al Sharqiya News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/PeAcXB9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://indexforce.com/newshighres/mystream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_75",
+      "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+      "category": "religious",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_76",
+      "name": "Al Wilayah (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/OI1HQv5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_77",
+      "name": "Al Wousta TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/zgMqQPQ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_78",
+      "name": "Al Yaum TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/rBixF3P.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_79",
+      "name": "Al Yawm (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/0HYTK6w.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_80",
+      "name": "Al-Aimma TV (1080p)",
+      "category": "religious",
+      "logo": "https://alaimma.tv/alaimma-logo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://alaimma.tv/live/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_81",
+      "name": "Al-Bawadi TV (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/i3FRml2.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_82",
+      "name": "Al-Fady TV (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/7L0l0iY.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_83",
+      "name": "Al-Hawyah (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/PbzccXt.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_84",
+      "name": "Al-Iman TV (Lebanon) (240p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/4WKQppG.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_85",
+      "name": "Al-Jawadain TV (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/Eo3UYCK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_86",
+      "name": "Al-Manar (576p) [Not 24/7]",
+      "category": "news",
+      "logo": "https://i.imgur.com/sOQLV7L.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://edge.fastpublish.me/live/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_87",
+      "name": "Al-Naeem TV",
+      "category": "general",
+      "logo": "https://i.imgur.com/JyWjfIB.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://37.238.136.61/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_88",
+      "name": "Al-Rafidain TV (720p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/rjXDCN5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_89",
+      "name": "Al-Sahat TV (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/UVndAta.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_90",
+      "name": "Al-Souriya TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/8FILgXT.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_91",
+      "name": "Alabbassia TV (1080p)",
+      "category": "religious",
+      "logo": "https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.alabbassia.com/live/alabbassia/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_92",
+      "name": "Alalam News Channel Syria (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/WQKYPKD.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://live2.alalam.ir/alalam.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_93",
+      "name": "Alarabiya (1080p)",
+      "category": "news",
+      "logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_94",
+      "name": "Alawla TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/3Kv0t3X.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.alawla.tv/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_95",
+      "name": "Alerth Alnabawi Channel (576p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/iYibJxK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://82.212.74.2:8000/live/7307.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_96",
+      "name": "Alfath Sonnah TV (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/7VYJStp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_97",
+      "name": "Alghadeer TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/YPj6kXq.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_98",
+      "name": "Alhaqeqa Aldawlia (1080p) [Not 24/7]",
+      "category": "news",
+      "logo": "",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ghaasiflu.online/alhqeqa/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_99",
+      "name": "Alikhbaria Syria (1080p)",
+      "category": "news",
+      "logo": "https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_423/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_100",
+      "name": "Alistiqama TV (576p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/2FPtYZr.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_101",
+      "name": "Alkalema TV (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/dtXLXiI.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ca1.buximedia.com/coa/alkalema/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_102",
+      "name": "Alkarma TV Australia (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/90ykspa.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5a8308add0b31.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_103",
+      "name": "Alkarma TV Family (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/yUEuQA2.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_104",
+      "name": "Alkarma TV Middle East (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/6OmNw5A.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_105",
+      "name": "Alkarma TV North America & Canada (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/pnm60bq.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmana1.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_106",
+      "name": "Alkarma TV Praise (720p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/bJLKkou.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_107",
+      "name": "Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/t2ZkRbr.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_108",
+      "name": "Alkarma TV Youth & English (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/kpuO8m7.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_109",
+      "name": "Alkass Eight (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/ADQkn9l.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_110",
+      "name": "Alkass Five (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/6RGNGsM.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_111",
+      "name": "Alkass Four (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/iDL65Wu.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_112",
+      "name": "Alkass Nine (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/HZmyKrS.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_113",
+      "name": "Alkass One (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/10mmlha.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_114",
+      "name": "Alkass Seven (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/3eyHP3S.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_115",
+      "name": "Alkass SHOOF 2 (720p)",
+      "category": "sports",
+      "logo": "https://shoof.alkass.net/assets/images/shoof2.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_116",
+      "name": "Alkass SHOOF 3 (1080p)",
+      "category": "sports",
+      "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_117",
+      "name": "Alkass SHOOF (1080p)",
+      "category": "sports",
+      "logo": "https://shoof.alkass.net/assets/images/shoof.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_118",
+      "name": "Alkass Six (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/CrPSPSC.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_119",
+      "name": "Alkass Ten (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/zbWYks3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_120",
+      "name": "Alkass Three (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/d57BdFh.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_121",
+      "name": "Alkass Two (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/8w61kFX.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_122",
+      "name": "Alkhuzama Radio (1080p)",
+      "category": "general",
+      "logo": "https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_123",
+      "name": "Almagd TV Middle East (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/3pUik3b.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_124",
+      "name": "Almagd TV North America (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/3pUik3b.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_125",
+      "name": "Almahriah TV (576p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/GgEeTNr.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://starmenajo.com/hls/almahriah/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_126",
+      "name": "Alquran (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/lqVwrAF.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ktvlive.online/stream/hls/ch1.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_127",
+      "name": "Alrai TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/ZohZFuq.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_128",
+      "name": "Alshahed TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/aiK384O.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_129",
+      "name": "Altaghier TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/YTyCBvB.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_130",
+      "name": "Althania (1080p)",
+      "category": "general",
+      "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_131",
+      "name": "Alwesam TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/rtqVAxf.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.addresses-sat.com/Alwesam/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_132",
+      "name": "ALWifak News TV (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/1vqhmNz.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_133",
+      "name": "Alzarga TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/aMxID9Q.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_134",
+      "name": "Amman TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/5l7kw0b.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_135",
+      "name": "Amou Yazid TV (576p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/L8UPGPC.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_136",
+      "name": "Anwar TV2 (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/yHZXPcn.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_137",
+      "name": "Arabica TV (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/sTOoDy1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_138",
+      "name": "Arryadia (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/XjzK3gZ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://149.100.11.252:8000/play/a065/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_139",
+      "name": "Asharq Discovery (1080p)",
+      "category": "documentary",
+      "logo": "https://i.imgur.com/Czxi7yk.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_140",
+      "name": "Asharq Documentary (1080p)",
+      "category": "documentary",
+      "logo": "https://i.imgur.com/v6VsFEt.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_141",
+      "name": "Asharq News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/bqRC3sl.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live-news.asharq.com/asharq.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_142",
+      "name": "Asharq Radio (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/M6K8cD3.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_143",
+      "name": "Asil TV (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/gROQqFD.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.asil.tv/asiltv/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_144",
+      "name": "Assirat TV (576p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/ps4Gtj0.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_145",
+      "name": "Atfal & Mawaheb TV (1080p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/Y2BqP9m.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_146",
+      "name": "Attessia TV (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/kmfRNVy.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_147",
+      "name": "ATVSat (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/pwM5txv.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_148",
+      "name": "Bab Al Hara (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/QtlnZbq.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_149",
+      "name": "BabyFirst (720p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_150",
+      "name": "BabyTV MENA (720p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/4BDJ5FT.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_151",
+      "name": "Bahrain International (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/t6Lmntr.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_152",
+      "name": "Bahrain Quran (720p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/er5hOK4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_153",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "category": "sports",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_154",
+      "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+      "category": "sports",
+      "logo": "https://i.imgur.com/ZkuZmIo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_155",
+      "name": "Bahrain TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/LTD0jIm.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_156",
+      "name": "Baraem (1080p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/7woV4Cz.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_157",
+      "name": "BBC Arabic (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/ScyTG6P.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_158",
+      "name": "beIN 4K (2160p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/TTxh9tZ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_159",
+      "name": "beIN Drama 1 (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/d6AGFro.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_160",
+      "name": "beIN Gourmet (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/Iqvl7GS.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_161",
+      "name": "beIN Movies 1 Premiere (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/SmAq8yM.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_162",
+      "name": "beIN Movies 2 Action (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/jMGd93V.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_163",
+      "name": "beIN Movies 3 Drama (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/STmIWSa.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_164",
+      "name": "beIN Movies 4 Family (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/CjFA3mj.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_165",
+      "name": "beIN Series 1 (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/nCkbPOD.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_166",
+      "name": "beIN Series 2 (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/c0B8bmf.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_167",
+      "name": "beIN Sports 1 (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/Vtk2cGI.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_168",
+      "name": "beIN Sports 2 (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/vUJZSvs.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_169",
+      "name": "beIN Sports 3 (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/UYSMao3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_170",
+      "name": "beIN Sports 4 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/vwAgJNi.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_171",
+      "name": "beIN Sports 5 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/2Rha5aY.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_172",
+      "name": "beIN Sports 6 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/0wBdLYb.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_173",
+      "name": "beIN Sports 7 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/iODFwZi.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_174",
+      "name": "beIN Sports 8 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/CaFEyVn.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_175",
+      "name": "beIN Sports 9 (1080p)",
+      "category": "sports",
+      "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_176",
+      "name": "beIN Sports (720p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/RLrMBlm.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_177",
+      "name": "beIN Sports News (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/ZNjQzR5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_178",
+      "name": "beIN Sports Xtra 1 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/O9lTxQA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_179",
+      "name": "beIN Sports Xtra 2 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/08Y2CW1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_180",
+      "name": "beIN Sports Xtra 3 (1080p)",
+      "category": "sports",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_181",
+      "name": "beIN Sports Xtra 4 (720p)",
+      "category": "sports",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_182",
+      "name": "beIN Sports Xtra 5 (720p)",
+      "category": "sports",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_183",
+      "name": "beIN Sports Xtra 6 (720p)",
+      "category": "sports",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_184",
+      "name": "beIN Sports Xtra 7 (720p)",
+      "category": "sports",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_185",
+      "name": "beIN Sports Xtra 8 (720p)",
+      "category": "sports",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_186",
+      "name": "beIN Sports Xtra 9 (720p)",
+      "category": "sports",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_187",
+      "name": "BeitolAbbas TV Channel (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/s8PfUQy.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.beitolabbas.tv/live/beitolabbastv.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_188",
+      "name": "Berbere TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/Uc2PAmL.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_189",
+      "name": "Big Time Plus (1080p)",
+      "category": "general",
+      "logo": "https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_190",
+      "name": "Cartoon Network Arabic",
+      "category": "kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_191",
+      "name": "Cartoonito MENA (720p)",
+      "category": "kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_192",
+      "name": "CBC (Egypt) (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/8apNaLP.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_193",
+      "name": "CBC Drama (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/I8YdakH.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_194",
+      "name": "CBC Sofra (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/YAdk2WR.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_195",
+      "name": "CGTN Arabic (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/AkFFrS7.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_196",
+      "name": "Ch4Teen Documentary (1080p)",
+      "category": "documentary",
+      "logo": "https://i.imgur.com/pHpFGeg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ch14.tv/live/ch4teendoc/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_197",
+      "name": "Chada TV (720p)",
+      "category": "general",
+      "logo": "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_198",
+      "name": "Channel8 (720p)",
+      "category": "news",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_199",
+      "name": "Charity TV (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/U9z8WBY.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_200",
+      "name": "Cinema 1 (540p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/qvfmqE1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_201",
+      "name": "Cinema 2 (540p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/rOvgTZf.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_202",
+      "name": "Close-Up China (1080p)",
+      "category": "documentary",
+      "logo": "https://i.imgur.com/Erol9gj.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_203",
+      "name": "CNA (Algeria) (360p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/Ki3ySUE.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_204",
+      "name": "CNBC Arabiya (1080p)",
+      "category": "general",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_205",
+      "name": "Coptic TV (720p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://www.ctvchannel.tv/images/CTV-logo-white.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ctv.icopts.app/CTV/index.fmp4.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_206",
+      "name": "Dabanga TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/BH1N6TA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_207",
+      "name": "Dijlah TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/kyzH3G5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ghaasiflu.online/Dijlah/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_208",
+      "name": "Disney Channel EMEA (576p)",
+      "category": "kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://5.57.74.130/Disney/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_209",
+      "name": "DMC (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/iy70Xxr.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_210",
+      "name": "DMC Drama (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/OOXylJI.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_211",
+      "name": "Dr Pal TV (720p)",
+      "category": "general",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.cisk.tech/drpal/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_212",
+      "name": "Dubai TV International (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/UMmbyHv.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_139/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_213",
+      "name": "DW Arabic (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_214",
+      "name": "Echorouk News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/TNtjYcw.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_215",
+      "name": "Echorouk TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/33rf7KV.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_216",
+      "name": "El Bilad TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/7c1JjCd.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_217",
+      "name": "El Hayat TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/C0s1I8w.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_218",
+      "name": "El Radio 9090 FM (480p)",
+      "category": "general",
+      "logo": "https://www.9090.fm/images/logo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://9090video.mobtada.com/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_219",
+      "name": "El Watania 1 (1080i)",
+      "category": "general",
+      "logo": "https://i.imgur.com/gNr2V14.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_220",
+      "name": "El Watania 2 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/kgkrD3V.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_221",
+      "name": "El-Heddaf TV (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/cDkIDIA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_222",
+      "name": "Elbeshara GTV (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/b0Wx7pE.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_223",
+      "name": "Elhiwar Ettounsi TV (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/qYG1qLO.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_224",
+      "name": "Elsharq TV (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/8vmfZb5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_225",
+      "name": "Elwatania TV (1080i)",
+      "category": "general",
+      "logo": "https://i.imgur.com/NKR8WFq.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_226",
+      "name": "Elyssa TV (1080p)",
+      "category": "news",
+      "logo": "https://tv.elyssatv.com/logo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://tv.elyssatv.com/live/master.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_227",
+      "name": "Ennahar TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/C0TCA1s.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_228",
+      "name": "ERi-TV 1 (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/bTR0Huw.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_229",
+      "name": "Extra Live (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/Cv2O0Cj.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_230",
+      "name": "Extra News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/9HREF7o.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_231",
+      "name": "Fairuz (1080p)",
+      "category": "general",
+      "logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_232",
+      "name": "Fajer TV 1 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/1xERxmB.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://balance.footballii.ir/hls2/ozfest.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_233",
+      "name": "Falastini TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/6B3Cims.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_234",
+      "name": "Fann (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/bQWhS0W.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_235",
+      "name": "Fatafeat (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/jCsUXTk.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_236",
+      "name": "France 24 Arabic (1080p)",
+      "category": "news",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_237",
+      "name": "Fujairah TV (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/D2tOhbE.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_238",
+      "name": "Future TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/OaqEpwe.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_239",
+      "name": "God Stands Kids Club TV Arabic",
+      "category": "kids",
+      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_240",
+      "name": "God Stands TV Arabic",
+      "category": "religious",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_241",
+      "name": "Habib TV (720p)",
+      "category": "religious",
+      "logo": "https://i.ibb.co/spZRy7mg/habib.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ncdn.telewebion.ir/habib/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_242",
+      "name": "Hala London (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/bM4VZDH.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_243",
+      "name": "Hala TV (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/028M4Ew.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.panet.com/edge/halaTV/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_244",
+      "name": "Halab Today TV (1080p)",
+      "category": "news",
+      "logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_245",
+      "name": "Hannibal TV (720p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/sIMmkBo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_246",
+      "name": "Holy Quran Radio (1080p)",
+      "category": "religious",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_247",
+      "name": "Holy Quran Radio Nablus (720p)",
+      "category": "religious",
+      "logo": "https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_248",
+      "name": "Hya TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/XjBIi0e.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_249",
+      "name": "i24NEWS Arabic (1080p)",
+      "category": "news",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_250",
+      "name": "I News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/9lOuzHQ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.i-news.tv/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_251",
+      "name": "iFilm Arabic",
+      "category": "drama",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_252",
+      "name": "Imam Hussein TV 2 (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_253",
+      "name": "Investigation Discovery Europe (1080p)",
+      "category": "documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_254",
+      "name": "Iqraa Africa & Europe (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/nUlZvSe.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_255",
+      "name": "Iqraa Arabic (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/HPVsIa4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_256",
+      "name": "Iqraa Quran (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/HPVsIa4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_257",
+      "name": "Iraq Future (480p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/Z7woTe5.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_258",
+      "name": "Ishtar TV SD (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/qzApokm.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_259",
+      "name": "Jeddah Radio (1080p)",
+      "category": "general",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_260",
+      "name": "JeemTV (1080p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/dvCrNQ8.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_261",
+      "name": "Jordan Archive (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/8UrCl4k.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_262",
+      "name": "Jordan Comedy (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/DuwwoO2.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_263",
+      "name": "Jordan Drama (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/gvIAEsJ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_264",
+      "name": "Jordan Kitchen (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/B45qcQX.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_265",
+      "name": "Jordan Songs (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/1DE7Gmw.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_266",
+      "name": "Jordan Sport (1080p) [Geo-blocked]",
+      "category": "sports",
+      "logo": "https://i.imgur.com/2EmrZPQ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_267",
+      "name": "Jordan Tourism (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/gpeIoU9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_268",
+      "name": "Jordan TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/0XozB5N.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_269",
+      "name": "Kaifa TV (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/zGGeSQg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://82.212.74.2:8000/live/7311.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_270",
+      "name": "Karbala Documentary",
+      "category": "documentary",
+      "logo": "https://www.karbala-tv.iq/documentary/static/img/logo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ktvlive.online/stream/hls/ch3.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_271",
+      "name": "Kolalnas TV",
+      "category": "news",
+      "logo": "https://i.imgur.com/OyMxcRG.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://htvint.mada.ps/kolalnas/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_272",
+      "name": "Koogi TV (1080p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/zojMTP9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_273",
+      "name": "KSA Sports 1 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/ONKNOAp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_274",
+      "name": "KSA Sports 2 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/v8ULLqg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_275",
+      "name": "KSA Sports 3 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/BXfCvez.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_276",
+      "name": "KSA Sports 4 (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/TNZEKP6.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_277",
+      "name": "KTV 1 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/kG0d8Ay.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_278",
+      "name": "KTV Al Qurain (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/naVEZtj.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_279",
+      "name": "KTV Arabe (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/jg3VAxO.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_280",
+      "name": "KTV Ethraa (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/hqEbc49.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_281",
+      "name": "KTV News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/erZ0Ol1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_282",
+      "name": "KTV Sport (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/R1hGX1d.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_283",
+      "name": "KTV Sport Plus (1080p)",
+      "category": "sports",
+      "logo": "https://i.imgur.com/l4oX0gf.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_284",
+      "name": "Kurdistan TV (720p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/mjQptpc.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_285",
+      "name": "Kurdsat (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/UAbSwYA.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_286",
+      "name": "Kurdsat News (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/F3XRwkt.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_287",
+      "name": "Laayoune TV (720p)",
+      "category": "general",
+      "logo": "https://www.snrt.ma/sites/default/files/2023-04/laayoune.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_288",
+      "name": "Lana TV (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/xPoycVY.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_289",
+      "name": "LBC (576p)",
+      "category": "general",
+      "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_327/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_290",
+      "name": "LBC International (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/h26xtUv.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_521/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_291",
+      "name": "Libya Al Ahrar TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/xkQKVGi.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_292",
+      "name": "Libya Al Wataniya (360p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/KSUny9D.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_293",
+      "name": "LLBN TV Arabic (480p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/fbrQpC4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_294",
+      "name": "Logos TV (United States) (1080p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/h8DioXU.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://5a8308add0b31.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_295",
+      "name": "LoveWorld Arabic (360p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/KYMjRjK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_296",
+      "name": "LuaLua TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/Xoeeogw.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_297",
+      "name": "Ma'an TV (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/hRFa03k.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://htvmada.mada.ps:4443/maannews/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_298",
+      "name": "MahdawiounTV (1080p) [Geo-blocked]",
+      "category": "religious",
+      "logo": "https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_299",
+      "name": "Majid Al Mohandis (1080p)",
+      "category": "general",
+      "logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_300",
+      "name": "Makan 33 (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/RVtQTed.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_301",
+      "name": "Makkah TV (576p)",
+      "category": "religious",
+      "logo": "https://i.ibb.co/r2k71w5N/download.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_302",
+      "name": "Manu Chat",
+      "category": "general",
+      "logo": "https://i.imgur.com/voyoljW.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://vmi747311.contaboserver.net/hls/livetv.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_303",
+      "name": "Maraya (1080p)",
+      "category": "drama",
+      "logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_304",
+      "name": "Marina TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/F2PzEaw.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_305",
+      "name": "Marjaeyat TV Arabic (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/LsYYkUI.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_306",
+      "name": "Master Chefs Academy TV (720p)",
+      "category": "general",
+      "logo": "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_307",
+      "name": "Mazzika (576p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/P7PUHIx.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://149.100.11.235:8080/Mazzika/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_308",
+      "name": "MBC 1 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/CiA3plN.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_309",
+      "name": "MBC 1 Egypt (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/CiA3plN.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_310",
+      "name": "MBC 1 USA (1080p) [Geo-blocked]",
+      "category": "general",
+      "logo": "https://i.imgur.com/CiA3plN.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_311",
+      "name": "MBC 2 (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/n9mSHuP.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_375/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_312",
+      "name": "MBC 3 (1080p)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/PVt8OPN.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_313",
+      "name": "MBC 3 USA (1080p) [Geo-blocked]",
+      "category": "kids",
+      "logo": "https://i.imgur.com/PVt8OPN.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_314",
+      "name": "MBC 4 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/BcXASJp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_315",
+      "name": "MBC 5 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/fRWaDyF.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_316",
+      "name": "MBC Action (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/OWZAghw.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_378/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_317",
+      "name": "MBC Bollywood (1080p) [Geo-blocked]",
+      "category": "drama",
+      "logo": "https://i.imgur.com/TTAGFHG.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_318",
+      "name": "MBC Drama (United Arab Emirates) (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/g5PWnqp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_319",
+      "name": "MBC Drama USA (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/g5PWnqp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_320",
+      "name": "MBC Iraq (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/D0LxiPE.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_321",
+      "name": "MBC Masr 2 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/KHo7Gtn.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_322",
+      "name": "MBC Masr (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/o2elx0u.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_323",
+      "name": "MBC Masr Drama (1080p)",
+      "category": "drama",
+      "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_324",
+      "name": "MBC Masr USA (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/o2elx0u.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_325",
+      "name": "MBC Max (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/A02CptP.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_326",
+      "name": "MBC Mood (1080p)",
+      "category": "general",
+      "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_327",
+      "name": "MBC+ Drama (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/lxWdjXG.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_328",
+      "name": "MBC+ Etisalat (720p)",
+      "category": "general",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_329",
+      "name": "MBC+ Variety (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/SfA0YaR.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_330",
+      "name": "Medi1TV Arabic (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/3YsZPY6.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_331",
+      "name": "Medi1TV Maghreb (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/F5OFQsp.jpeg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_332",
+      "name": "Mekameleen TV (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/q7iVchl.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_333",
+      "name": "Melody FM (720p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/J8omcNz.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_334",
+      "name": "mfm (1080p)",
+      "category": "general",
+      "logo": "https://www.mtv.com.lb/images/header/mfm-logo.svg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_335",
+      "name": "Miracle Channel (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/yrt7Rw9.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_336",
+      "name": "Mission Asia (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/B5mKwF6.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_337",
+      "name": "Mix Bel Araby (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/KucgM9c.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_338",
+      "name": "Mix Hollywood (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/1ENdbZn.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_339",
+      "name": "Mix One (1080p)",
+      "category": "general",
+      "logo": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_340",
+      "name": "Mohammed Abdo (1080p)",
+      "category": "general",
+      "logo": "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_341",
+      "name": "Moj TV (1080p)",
+      "category": "general",
+      "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mojhls.wns.live/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_342",
+      "name": "Mosaique FM (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/GDUykah.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_343",
+      "name": "Movies Action (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/NIVhISa.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_344",
+      "name": "Movies Thriller (1080p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/JWihdcl.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_345",
+      "name": "MTA1 World (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/bYiRfAg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_346",
+      "name": "MTA2 Europe (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/aVts0sz.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_347",
+      "name": "MTA3 Al-Arabia (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/m3PEldJ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_348",
+      "name": "MTA6 Asia (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/nhCNPJI.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_349",
+      "name": "MTA7 Asia (1080p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/3Nl8Tpu.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_350",
+      "name": "MTV Lebanon (1080p)",
+      "category": "general",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_351",
+      "name": "Musawa Channel (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/GB2Q9kl.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://pbc.furrera.ps/musawahd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_352",
+      "name": "Muslim Network TV",
+      "category": "religious",
+      "logo": "",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://afghantv.app/hls2/muslimnetwork/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_353",
+      "name": "Nabaa TV (720p) [Not 24/7]",
+      "category": "news",
+      "logo": "https://i.imgur.com/p8eRgSs.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://31.14.40.237:1935/live/Nabaa/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_354",
+      "name": "Nablus TV (720p) [Not 24/7]",
+      "category": "news",
+      "logo": "https://i.imgur.com/GoLhaDK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://htvmada.mada.ps:8888/nabluslive/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_355",
+      "name": "National Geographic Middle East (540p)",
+      "category": "documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_356",
+      "name": "News of the World Arabic (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/MfyRQCs.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.nowtelly.com/now_arabic/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_357",
+      "name": "Nick Jr. Arabia (1080p)",
+      "category": "kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_358",
+      "name": "Nickelodeon Arabia (1080i)",
+      "category": "kids",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_359",
+      "name": "Nicktoons Arabia (1080i)",
+      "category": "kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_360",
+      "name": "Nidae AlIslam Radio (1080p)",
+      "category": "religious",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_361",
+      "name": "Nile Drama (576p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/FasJFMM.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://185.9.2.18/chid_352/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_362",
+      "name": "NogoumFMTV (672p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/krp3kgv.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_363",
+      "name": "Nour Al Koddass (406p) [Not 24/7]",
+      "category": "religious",
+      "logo": "https://i.imgur.com/dF4Mvts.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_364",
+      "name": "Nour Al Sharq (576p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/EEy2dUr.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_365",
+      "name": "Nour El Shabeb (720p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/cNr0vl1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_366",
+      "name": "Nour Mariam (576p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/Ow5Lqh6.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_367",
+      "name": "Noursat (576p)",
+      "category": "religious",
+      "logo": "https://i.imgur.com/6Zs5rx4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_368",
+      "name": "Oman Sports TV (1080p) [Not 24/7]",
+      "category": "sports",
+      "logo": "https://i.imgur.com/1omi7p8.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_369",
+      "name": "Oman TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/rBftT9x.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_370",
+      "name": "Oman TV Cultural (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/b38wNPK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_371",
+      "name": "Oman TV Mubashir (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/UkQTR5b.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_372",
+      "name": "One TV (Algeria) (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/wluVKm3.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_373",
+      "name": "One TV (Lebanon) (720p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/O4DuR9G.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_374",
+      "name": "OneFM (720p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.ibb.co/Vp2G9wTz/onefmlb.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_375",
+      "name": "OSN Family (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/UHKrdBL.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_376",
+      "name": "OSN Yahala (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/FHyYEDC.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_377",
+      "name": "OSN Yahala Bil Arabi (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/963jtZb.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_378",
+      "name": "OTV (Lebanon) (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/toxFMeY.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_379",
+      "name": "Palestine Al Yawm (720p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/n8dSgx4.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_380",
+      "name": "Palestine Edu (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/AwVHXyC.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_381",
+      "name": "Palestine Mubasher (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/68llVTZ.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://pbc.furrera.ps/palestinelivehd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_382",
+      "name": "Palestine Satellite Channel (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/4B5FvmX.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://pbc.furrera.ps/palestinehd/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_383",
+      "name": "Palestine Today (480p) [Geo-blocked]",
+      "category": "news",
+      "logo": "https://i.imgur.com/BS8XXug.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.paltodaytv.com/paltv/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_384",
+      "name": "Palestinetv (720p)",
+      "category": "general",
+      "logo": "https://i.ibb.co/svrZNZTX/Palestine.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_385",
+      "name": "Panorama FM (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/JkDD3bK.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_386",
+      "name": "Prime (Syria) (1080p)",
+      "category": "sports",
+      "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cdn.bestream.io/prime/prime.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_387",
+      "name": "Pulse95 Radio (1080p)",
+      "category": "general",
+      "logo": "https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_388",
+      "name": "Qatar Television 2 (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/iWJxDUm.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_389",
+      "name": "Qatar Television (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/N5RB4sp.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_390",
+      "name": "Qatar TV The Holy Quran (1080p)",
+      "category": "religious",
+      "logo": "https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_391",
+      "name": "QBC (1080p)",
+      "category": "news",
+      "logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_392",
+      "name": "Rabeh Saqer (1080p)",
+      "category": "general",
+      "logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_393",
+      "name": "Radio Albalad TV (720p)",
+      "category": "general",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_394",
+      "name": "Radio Fann Jordan Studio (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://cdn-profiles.tunein.com/s142626/images/logod.jpg",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://45.63.116.205/hls2/stream1.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_395",
+      "name": "Radio Yaqeen Jordan City View (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/wHOQU0R.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "http://45.63.116.205/hls4/stream1.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_396",
+      "name": "Rajeen TV (1080p) [Not 24/7]",
+      "category": "general",
+      "logo": "https://i.imgur.com/6Cx22ya.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_397",
+      "name": "RASD TV (1080i)",
+      "category": "general",
+      "logo": "https://i.imgur.com/9Pb8806.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_398",
+      "name": "Rashid AlMajed (1080p)",
+      "category": "general",
+      "logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_399",
+      "name": "Red TV Lebanon (1080p)",
+      "category": "news",
+      "logo": "https://i.imgur.com/bWwY885.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_400",
+      "name": "Ritmu TV",
+      "category": "general",
+      "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_401",
+      "name": "Rojava TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/42noysO.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_402",
+      "name": "Ronahi TV (1080p)",
+      "category": "general",
+      "logo": "https://i.imgur.com/JSvJpD8.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_403",
+      "name": "Rotana Cinema Egypt (1080p) [Geo-blocked]",
+      "category": "drama",
+      "logo": "https://i.imgur.com/dGlKoLW.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "ch_404",
+      "name": "Rotana Cinema KSA (540p)",
+      "category": "drama",
+      "logo": "https://i.imgur.com/pGgp38I.png",
+      "featured": false,
+      "status": "online",
+      "servers": [
+        {
+          "name": "سيرفر ١ (HD)",
+          "type": "mp4",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
     }
   ]
 }
