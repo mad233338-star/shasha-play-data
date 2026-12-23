@@ -2,7 +2,7 @@
   "appConfig": {
     "appName": "شاشة بلاي",
     "logoUrl": "",
-    "tmdbApiKey": "",
+    "tmdbApiKey": "e89aad745abf3a55616e71046388edcb",
     "maintenanceMode": false,
     "maintenanceMessage": "التطبيق تحت الصيانة حالياً لتحسين الجودة، نعود قريباً.",
     "update": {
@@ -132,31 +132,42 @@
   "movies": [
     {
       "id": "mov_1",
-      "title": "طريق النهاية",
-      "category": "arabic",
-      "genres": [
-        "أكشن",
-        "إثارة"
-      ],
+      "title": "أفنجرز: ظهور دكتور دووم",
+      "category": "global",
+      "genres": [],
       "year": 2026,
-      "rating": 8.7,
-      "poster": "https://picsum.photos/seed/shasha-movie-1/600/900",
-      "backdrop": "https://picsum.photos/seed/shasha-movie-1-bg/1600/900",
-      "description": "ضابط سابق يخوض سباقاً مع الزمن لإنقاذ مدينته من هجوم مخطط له، ويكتشف أن العدو أقرب إليه مما توقع.",
-      "featured": true,
-      "addedAt": "2026-12-20",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w500/vWHqv3l0QiOnqAbVfDcPwIDnPcO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "description": "أبطال محبوبون من ثلاثة أكوان مختلفة يُدفعون نحو صدام مميت، ويواجهون تهديدًا مرعبًا قد يمحو وجودهم بالكامل… شيء يفوق كل ما عرفوه من قبل.",
+      "featured": false,
+      "addedAt": "2026-12-23",
       "servers": [
         {
-          "name": "سيرفر ١ (جودة عالية)",
+          "name": "سيرفر 1 (ترجمة عربية)",
           "type": "hls",
-          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "url": "https://vidsrc.cc/v2/embed/movie/1003596",
           "userAgent": "",
           "referer": ""
         },
         {
-          "name": "سيرفر ٢ (نسخة احتياطية)",
-          "type": "mp4",
-          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1003596&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1003596",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1003596&tmdb=1",
           "userAgent": "",
           "referer": ""
         }
@@ -164,24 +175,42 @@
     },
     {
       "id": "mov_2",
-      "title": "الحارس الأخير",
+      "title": "كثيب: القسم الثالث",
       "category": "global",
-      "genres": [
-        "أكشن",
-        "مغامرة"
-      ],
-      "year": 2025,
-      "rating": 8.1,
-      "poster": "https://picsum.photos/seed/shasha-movie-2/600/900",
-      "backdrop": "https://picsum.photos/seed/shasha-movie-2-bg/1600/900",
-      "description": "محارب قديم يعود من العزلة لحماية قرية صغيرة من جماعة مسلحة تبحث عن أثر قديم دفين تحت المدينة.",
-      "featured": true,
-      "addedAt": "2026-12-18",
+      "genres": [],
+      "year": 2026,
+      "rating": 7.4,
+      "poster": "https://image.tmdb.org/t/p/w500/MpnkSyFs7dy04TALMBJ5UDs5E2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "بعد ما يقرب من عقدين من استيلائه على السلطة في الإمبراطورية، أصبح بول أتريدس الآن إمبراطورًا لا يرحم، وعليه أن يواجه عواقب حكمه مع عودة الحلفاء القدامى، وظهور تهديدات جديدة مرعبة، وتربص الخيانة في كل ظل. تطارده رؤى انهيار الإمبراطورية وعودة حبه الذي فقده منذ زمن طويل، فينجذب بول إلى مؤامرة واسعة النطاق، بينما تقف تشاني في قلب غموضها المتكشف. ومع اقتراب الأعداء، يتعين على بول مواجهة الثمن الحقيقي للسلطة ومصير الأشخاص الذين يحبهم أكثر من أي شيء آخر.",
+      "featured": false,
+      "addedAt": "2026-12-23",
       "servers": [
         {
-          "name": "سيرفر ١ (بث مباشر)",
+          "name": "سيرفر 1 (ترجمة عربية)",
           "type": "hls",
-          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "url": "https://vidsrc.cc/v2/embed/movie/1170608",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1170608&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1170608",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1170608&tmdb=1",
           "userAgent": "",
           "referer": ""
         }
@@ -189,24 +218,42 @@
     },
     {
       "id": "mov_3",
-      "title": "حكاية إسطنبول",
-      "category": "turkish",
-      "genres": [
-        "دراما",
-        "رومانسي"
-      ],
-      "year": 2025,
-      "rating": 7.8,
-      "poster": "https://picsum.photos/seed/shasha-movie-3/600/900",
-      "backdrop": "https://picsum.photos/seed/shasha-movie-3-bg/1600/900",
-      "description": "قصة حب تجمع بين رسامة شابة ومهندس معماري في أزقة إسطنبول، حيث يتشابك الماضي مع الحاضر.",
+      "title": "سبايدر-مان: يوم جديد",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/w500/1hqkM7Xo7d5zylpSolUeYAbFbe5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "description": "بينما يواصل \"بيتر باركر\" حماية المدينة بصفته \"الرجل العنكبوت\" في عالمٍ لم يعد يتذكره أحد، يجد نفسه وحيدًا وهو يشاهد أصدقاءه القدامى يمضون في حياتهم من دونه. ومع تصاعد الضغوط، يبدأ بالتغير بطريقة قد تعجز قواه عن كبحها. لكن هذا التحول قد يكون أمله الوحيد لمواجهة تهديدٍ غامض وخطير يلوح في الأفق، عدو يمتلك قوة مرعبة لا يستطيع أحد حتى رؤيته، ويهدد المدينة وكل من يهتم \"بيتر\" لأمرهم.",
       "featured": false,
-      "addedAt": "2026-12-15",
+      "addedAt": "2026-12-23",
       "servers": [
         {
-          "name": "سيرفر ١ (جودة عالية)",
+          "name": "سيرفر 1 (ترجمة عربية)",
           "type": "hls",
-          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "url": "https://vidsrc.cc/v2/embed/movie/969681",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=969681&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/969681",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=969681&tmdb=1",
           "userAgent": "",
           "referer": ""
         }
@@ -214,24 +261,730 @@
     },
     {
       "id": "mov_4",
-      "title": "ليل القاهرة",
-      "category": "arabic",
-      "genres": [
-        "كوميديا",
-        "دراما"
-      ],
-      "year": 2024,
-      "rating": 7.5,
-      "poster": "https://picsum.photos/seed/shasha-movie-4/600/900",
-      "backdrop": "https://picsum.photos/seed/shasha-movie-4-bg/1600/900",
-      "description": "ثلاثة أصدقاء يقررون تحقيق حلمهم بافتتاح مقهى في وسط البلد، لكن العقبات تجعل ليلتهم لا تُنسى.",
+      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "category": "turkish",
+      "genres": [],
+      "year": 2026,
+      "rating": 5.1,
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "description": "كوميديا تركية عن محاولة «رجب» إنقاذ مقهى صديقه نور الله، المهدد بالإغلاق بسبب الديون المتراكمة. حين يعرف أن هولوسي، أحد أكبر المدينين للمقهى، فقد عمله ولم يحصل على مستحقاته التقاعدية، يتدخل رجب لمساعدته ويبدأ العمل بدلًا منه حارسَ أمن. لكن دخوله عالم الوظائف والقواعد الجديدة يقوده إلى سلسلة من المواقف والمغامرات الكوميدية، بينما يسعى لإنقاذ المقهى ومساندة صديقه",
       "featured": false,
-      "addedAt": "2026-12-10",
+      "addedAt": "2026-12-23",
       "servers": [
         {
-          "name": "سيرفر ١ (ملف مباشر)",
-          "type": "mp4",
-          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1584720",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1584720&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1584720",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1584720&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_5",
+      "title": "En nombre de otro",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 7.9,
+      "poster": "https://image.tmdb.org/t/p/w500/rDFHF3arthZJkySZnlhp7N3EWkh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "description": "يدخل رجل إلى قسم شرطة ليدلي باعتراف، لكنه سرعان ما يكشف عن مخطط أكبر يُشعل لعبة نفسية ماكرة ترتبط بجريمة قتل تبدو مستحيلة.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1623160",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1623160&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1623160",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1623160&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_6",
+      "title": "راي غن",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w500/3JsyRMh15kOzqaFF7bxpVoN4lOX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "description": "في مدينة متروبيا العملاقة، وهي مدينة في مستقبل بديل كما يُرى من عام 1939، ينجذب المحقق الخاص ريموند غان إلى قضية تتعلق بالكائنات الفضائية والقتل ونجم متعدد الوسائط يُدعى فينوس نوفا.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/940009",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=940009&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/940009",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=940009&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_7",
+      "title": "الأوديسة",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 8,
+      "poster": "https://image.tmdb.org/t/p/w500/bvjEvjhrumkl7FnzR3oopkR5pvx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "description": "يتتبع الفيلم رحلة أوديسيوس، الملك الأسطوري لـ \"إيثاكا\"، في عودته الطويلة والخطرة إلى وطنه بعد انتهاء حرب طروادة. تستغرق رحلته عشر سنوات، وخلالها يواجه أوديسيوس العديد من التحديات والمخاطر والمخلوقات الأسطورية",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1368337",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1368337&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1368337",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1368337&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_8",
+      "title": "كثيب: القسم الثاني",
+      "category": "global",
+      "genres": [],
+      "year": 2024,
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w500/3fZc7kZ09aZB0rtYBVK2hPojZec.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "description": "تابع الرحلة الأسطورية لبول أتريدس وهو يتحد مع تشاني وفريمن أثناء وجوده في طريق حربي للانتقام من المتآمرين الذين دمروا عائلته. في مواجهة الاختيار بين حب حياته ومصير الكون المعروف ، يسعى بولس إلى منع مستقبل رهيب لا يستطيع التنبؤ به سواه.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/693134",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=693134&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/693134",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=693134&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_9",
+      "title": "ألعاب الجوع: شروق الشمس عند الحصاد",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 7.6,
+      "poster": "https://image.tmdb.org/t/p/w500/7RkdT3P9zZOh4vGPC3hlRwLxheR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "description": "عُد إلى عالم \"بانيم\" قبل ٢٤ عاماً من أحداث \"ألعاب الجوع\" (The Hunger Games)، بدءاً من صباح يوم اختيار المشاركين في النسخة الخمسين من الألعاب، والتي تُعرف أيضاً باسم \"دورة اليوبيل الربع قرني الثانية\" (Second Quarter Quell).",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1300968",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1300968&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1300968",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1300968&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_10",
+      "title": "وحيد في المنزل",
+      "category": "global",
+      "genres": [],
+      "year": 1990,
+      "rating": 7.5,
+      "poster": "https://image.tmdb.org/t/p/w500/uYhI0A8dGa15GJD4mgaqaAhqPwA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "description": "يجد \"كيفن مكاليستر\"، ذو الثمانية أعوام، نفسه وحيدًا في المنزل بعدما تسافر عائلته لقضاء عطلة عيد الميلاد وتنسى اصطحابه معها. لكن الأمور تأخذ منحى مختلفًا عندما يحاول لصّان اقتحام المنزل، فيقرر \"كيفن\" الدفاع عنه بطريقته الخاصة ووضع مجموعة من الحيل لمواجهتهما.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/771",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=771&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/771",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=771&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_11",
+      "title": "كثيب",
+      "category": "global",
+      "genres": [],
+      "year": 2021,
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w500/dnB8WsuU7VAIznRIPJHJHhF1ht0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "description": "يصل بول أتريدس إلى أراكيس بعد أن قبل والده إدارة هذا الكوكب الخطير. إلا أن الفوضى تعمّ المكان إثر خيانة، حيث تتصارع القوى للسيطرة على الميلانج، وهو مورد ثمين.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/438631",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=438631&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/438631",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=438631&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_12",
+      "title": "أفنجرز: الحروب السرية",
+      "category": "global",
+      "genres": [],
+      "year": 2027,
+      "rating": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/bFjH0Gx80AD7AYS49GYd08nEdo5.jpg",
+      "description": "فيلم قادم ضمن \"المرحلة السادسة\" من عالم مارفل السينمائي (MCU)، ويُعد خاتمة ملحمة الأكوان المتعددة.  القصة لم تُعلن بعد.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1003598",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1003598&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1003598",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1003598&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_13",
+      "title": "رامايانا",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w500/burWHHGBfFsv4Q1e6NkH6C9RiCJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "description": "ملحمة قديمة تتبع أميرًا وأميرة شابين يمثل زواجهما ونفيهما اللاحق بداية رحلة أسطورية. إن قصتهم عن الحب والواجب والمصير تمهد الطريق لتحديات أكبر في المستقبل.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/656908",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=656908&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/656908",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=656908&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_14",
+      "title": "كلايفيس",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 7.7,
+      "poster": "https://image.tmdb.org/t/p/w500/4r5H5jVJoEDf5sakGeOTQ9jMsxZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "description": "يصعد \"مات هايغن\" بسرعة مذهلة من طفل شوارع في مدينة غوثام إلى نجم سينمائي لامع في هوليوود، لكن مسيرته تنتهي بشكل مأساوي عندما تتسبب أفعال أحد زعماء الجريمة المحليين في تشويه وجهه بشكل مروّع. وبعد أن يتخلى عنه فريقه ويجد نفسه بلا أي شيء، يلجأ مات إلى علاج متطور بتقنيات حديثة يعيده بأعجوبة إلى هيئته السابقة... لكنه يُحدث أيضًا تأثيرًا غير متوقع على قدرته على التمييز بين الواقع والخيال، ليدخل في دوامة مدمرة من الانتقام الأعمى الذي يلتهم كل شيء في طريقه.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1400940",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1400940&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1400940",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1400940&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_15",
+      "title": "حرب العوالم",
+      "category": "global",
+      "genres": [],
+      "year": 2025,
+      "rating": 4,
+      "poster": "https://image.tmdb.org/t/p/w500/2lpAL0ayJRna7dM2yqtCA4ppSPn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+      "description": "تدور أحداث فيلم \"حرب العوالم \" 2025 في عالم يتعرض لغزو فضائي، لكن الهجوم لا يكون بالطريقة التقليدية. تعتمد الكائنات الفضائية على سرقة المعلومات الشخصية للبشر واستغلالها عبر البيانات. يكتشف شخصية تدعى \"رادفورد\" مؤامرة كبيرة تهدد الأمن القومي، ويدرك أن المعركة هذه المرة ليست بالأسلحة فقط، بل من خلال الفضاء الرقمي.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/755898",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=755898&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/755898",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=755898&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_16",
+      "title": "أنا العب دور روكي",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w500/6NrDtqIuUJqIWjRkHTCtdSKSlfZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "description": "يروي الفيلم القصة الحقيقية الملهمة لكواليس صناعة فيلم الملاكمة الأسطوري \"روكي\" عام 1976، متتبعاً رحلة الممثل الشاب والمغمور آنذاك \"سيلفستر ستالون\" الذي يعاني من الفقر وشلل جزئي في الوجه وصعوبة في النطق، لكنه يمتلك إيماناً لا يتزعزع بموهبته.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1286656",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1286656&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1286656",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1286656&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_17",
+      "title": "المنتقمون: الحرب الأبدية",
+      "category": "global",
+      "genres": [],
+      "year": 2018,
+      "rating": 8.2,
+      "poster": "https://image.tmdb.org/t/p/w500/pig5cJjP08d9OUgBXNjiqbU6RjH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "description": "مع استمرار المنتقمون وحلفائهم في حماية العالم من التهديدات التي لا يمكن لأي بطل لوحده التعامل معها، ظهر خطر جديد من الظلال الكوني - ثانوس -  مستبد من العار المجحف، هدفه هو جمع كل حجارة اللانهاية الستة، التي تحمل قوة لا يمكن تصورها، واستخدامها لإلحاق إرادته الملتوية على كل الواقع. لقد قادت كل الأمور التي كافحها المنتقمون حتى هذه اللحظة  - لم يكن مصير الأرض ووجودها أكثر غموضاً من ذي قبل.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/299536",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=299536&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/299536",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=299536&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_18",
+      "title": "يوم سيئ",
+      "category": "global",
+      "genres": [],
+      "year": 2026,
+      "rating": 6.2,
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "description": "في أحد أسوأ أيام حياتها وأكثرها فوضى، تكافح الأم العزباء \"جوي\" للوفاء بوعد صغير قطعته لابنتها، في هذا الفيلم الكوميدي من بطولة \"كاميرون دياز\".",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/1515392",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=1515392&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/1515392",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=1515392&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_19",
+      "title": "بين النجوم",
+      "category": "global",
+      "genres": [],
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/w500/yA29YRrLgZaM1o0SYSEyUx7il7W.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "description": "يعيش كوبر، رائد الفضاء السابق الذي يعمل مزارعًا، في مستقبل تعاني فيه الأرض من أزمات بيئية تهدد بقاء البشرية. عندما يكتشف وجود طريق غامض عبر الفضاء، ينضم إلى مهمة سرية لاستكشاف عوالم بعيدة يمكن أن توفر للبشرية فرصة جديدة للحياة. يسافر كوبر مع فريق من العلماء عبر ثقب دودي بالقرب من زحل، ويواجهون كواكب مجهولة وظروفًا قاسية تجعل مرور الوقت مختلفًا عن الأرض. وبينما يحاول كوبر إنقاذ مستقبل البشرية، يظل أكبر دافع له هو العودة إلى أطفاله، لتتحول رحلته إلى صراع بين العلم والوقت والحب.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/157336",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=157336&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/157336",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=157336&tmdb=1",
+          "userAgent": "",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "id": "mov_20",
+      "title": "المنتقمون",
+      "category": "global",
+      "genres": [],
+      "year": 2012,
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w500/33t1YoZDXbTKORpaMUi8rYFVLXk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+      "description": "يجب على أقوى أبطال الأرض أن يتحدوا ويتعلموا القتال كفريق واحد إذا أرادوا إيقاف لوكي الشرير وجيشه الفضائي من استعباد البشرية.",
+      "featured": false,
+      "addedAt": "2026-12-23",
+      "servers": [
+        {
+          "name": "سيرفر 1 (ترجمة عربية)",
+          "type": "hls",
+          "url": "https://vidsrc.cc/v2/embed/movie/24428",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 2 (HD)",
+          "type": "hls",
+          "url": "https://vidsrc.xyz/embed/movie?tmdb=24428&ds_lang=ar",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 3 (سريع)",
+          "type": "hls",
+          "url": "https://vidsrc.to/embed/movie/24428",
+          "userAgent": "",
+          "referer": ""
+        },
+        {
+          "name": "سيرفر 4 (احتياطي)",
+          "type": "hls",
+          "url": "https://multiembed.mov/?video_id=24428&tmdb=1",
           "userAgent": "",
           "referer": ""
         }
